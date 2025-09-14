@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Google Font -->
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet"> -->
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Bootstrap -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Style css -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+      <!-- Top Bar -->
+<div class="tobbar">
+    <div class="container-fluid bg-success py-2">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-center text-white">
+          
+          <!-- Welcome -->
+          <div class="mb-2 mb-md-0">Welcome to Worldwide Electronics Store</div>
+          
+          <!-- Language + Currency -->
+          <div class="btn-group">
+            
+            <!-- Language -->
+            <button type="button" class="btn btn-language dropdown-toggle text-white" data-bs-toggle="dropdown" aria-expanded="false">
+              <img src="/imgs/imgi_1_flag_en.png" alt="English Flag" style="width:20px; margin-right:8px;"> English
+            </button>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li>
+                <a class="dropdown-item d-flex align-items-center" href="#">
+                  <img src="/imgs/imgi_4_flag_it.png" alt="Italian Flag" style="width:20px; margin-right:8px;">
+                  Italiano
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item d-flex align-items-center" href="#">
+                  <img src="/imgs/imgi_2_flag_es.png" alt="Spanish Flag" style="width:20px; margin-right:8px;">
+                  Español
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item d-flex align-items-center" href="#">
+                  <img src="/imgs/imgi_3_flag_zh-CN.png" alt="Chinese Flag" style="width:20px; margin-right:8px;">
+                  中国人
+                </a>
+              </li>
+            </ul>
+  
+            <!-- Currency -->
+            <button type="button" class="btn btn-language dropdown-toggle text-white" data-bs-toggle="dropdown" aria-expanded="false">
+              Pakistan (PKR ₨)
+            </button>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li><a class="dropdown-item" href="#">Australia (PKR ₨)</a></li>
+              <li><a class="dropdown-item" href="#">Austria (PKR ₨)</a></li>
+              <li><a class="dropdown-item" href="#">Belgium (PKR ₨)</a></li>
+              <li><a class="dropdown-item" href="#">Germany (PKR ₨)</a></li>
+              <li><a class="dropdown-item" href="#">Italy (PKR ₨)</a></li>
+              <li><a class="dropdown-item" href="#">Netherlands (PKR ₨)</a></li>
+              <li><a class="dropdown-item" href="#">Norway (PKR ₨)</a></li>
+              <li><a class="dropdown-item" href="#">Poland (PKR ₨)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End Top Bar -->
+  
+  <!-- Header -->
+  <div class="header">
+    <nav class="navbar bg-body-white">
+      <div class="container py-2 d-flex align-items-center justify-content-between">
+        
+        <!-- Logo -->
+        <div class="logo">
+          <img src="/imgs/imgi_5_logo_140x@2x.png" alt="Logo" style="max-height:50px;">
+        </div>
+        
+        <!-- Search -->
+        <form class="d-flex search-box flex-grow-1 mx-5 border-black">
+          <!-- Dropdown -->
+          <select class="form-select category-select w-auto me-2">
+            <option selected>All Categories</option>
+            <option value="1">Electronics</option>
+            <option value="2">Fashion</option>
+            <option value="3">Home & Kitchen</option>
+            <option value="4">Sports</option>
+            <option value="5">Books</option>
+          </select>
+      
+          <!-- Search Input -->
+          <input class="form-control search-input me-2" type="search" placeholder="Search for products..." aria-label="Search">
+          
+          <!-- Button -->
+          <button class="btn btn-primary search-btn" type="submit">Search</button>
+        </form>
+        
+        <!-- Right Side (Account, Heart, Cart) -->
+        <ul class="list-unstyled d-flex align-items-center mb-0">
+          
+          <!-- Login / Account -->
+          <li class="d-flex align-items-center me-4">
+            <a href="#" class="text-decoration-none text-black d-flex align-items-center">
+              <i class="fa-regular fa-user fa-lg me-2"></i>
+              <span class="d-flex flex-column align-items-start">
+                <span class="text-muted small">Login</span>
+                <span>Account</span>
+              </span>
+            </a>
+          </li>
+      
+          <!-- Heart -->
+          <li class="position-relative me-4">
+            <a href="#" class="text-black text-decoration-none">
+              <i class="fa-regular fa-heart fa-lg"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                0
+              </span>
+            </a>
+          </li>
+      
+          <!-- Cart -->
+          <li class="position-relative me-4">
+            <a href="#" class="text-black text-decoration-none">
+              <i class="fa-solid fa-cart-shopping fa-lg"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                0
+              </span>
+            </a>
+          </li>
+          
+          <!-- Your Cart -->
+          <li class="d-flex flex-column align-items-start">
+            <span class="text-muted small">Your Cart</span>
+            <span style="font-size: 14px;">RS.0.00</span>
+          </li>
+          
+        </ul>
+        
+      </div>
+    </nav>
+    <hr>
+    
+    
+    <div class="container-fluid  px-0">
+      <div class="container">
+        <div class="row align-items-center">
+        
+          <div class="col-lg-4 ">
+            <a class="text-decoration-none" href=""><h6 class="text-success">
+              <span><i class="fa-solid fa-bars"></i></span> Browse All Categories
+            </h6></a>
+          </div>
+      
+          <div class="col-lg-5 ">
+            <ul class="nav justify-content-center justify-content-lg-start">
+              <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Product</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
+            </ul>
+          </div>
+      
+          <div class="col-lg-3">
+            <ul class="list-unstyled d-flex align-items-center mb-0">
+              <li class="me-2"><i class="fa-solid fa-percent"></i></li>
+              <li><a href="#" class="text-decoration-none sale">Sale $20 Off Your First Order.</a></li>
+            </ul>
+          </div>
+      
+        </div>
+      </div>
+      
+      <!-- Move HR OUTSIDE the row -->
+      <hr>
+    </div>
+    
+    
+    
+  </div>
+
+
+    <main>
+
+        <section id="Landing" class="py-4">
+            <div class="container">
+                <div class="landing">
+                    <div class="row g-4">
+                        <div class="col-xl-8">
+                            <div id="carouselExampleCaptions" class=" carousel slide carousel-fade" data-bs-ride="carousel">
+                                <div class="carousel-inner ">
+                                    <div class="carousel-item active">
+                                        <div class="land-card land-img-con">
+                                            <img src="imgs/imgi_12_hero-Banner-1.2.png" class="d-block w-100" alt="...">
+                                            <img src="imgs/imgi_13_hero-Banner-m-2.png" class="d-block w-100" alt="">
+                                            <div class="land-card-info">
+                                                <span>New Arrivals</span>
+                                                <h1><span>4K</span> LCD <br> Radiant View LCD</h1>
+                                                <span>New Arrivals</span>
+                                                <a href="#">Shop Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                     <div class="land-card land-img-con">
+                                            <img src="imgs/imgi_14_hero-Banner-1.3.png" class="d-block w-100" alt="...">
+                                            <img src="imgs/imgi_15_hero-Banner-m-3.png" class="d-block w-100" alt="">
+                                            <div class="land-card-info">
+                                                <span>New Arrivals</span>
+                                                 <h1><span>4K</span> LCD <br> Radiant View LCD</h1>
+                                                <span>New Arrivals</span>
+                                                <a href="#">Shop Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                    <div class="land-card land-img-con">
+                                            <img src="imgs/imgi_10_hero-Banner.png" class="d-block w-100" alt="...">
+                                             <img src="imgs/imgi_11_hero-Banner-mb.png" class="d-block w-100" alt="">
+                                            <div class="land-card-info">
+                                                <span>New Arrivals</span>
+                                                 <h1><span>4K</span> LCD <br> Radiant View LCD</h1>
+                                                <span>New Arrivals</span>
+                                                <a href="#">Shop Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4">
+                            <div class="row g-3">
+                                <div class="col-12">
+                                <div class="land-card land-img-con2">
+                                           <img src="imgs/imgi_16_hero-Banner-2.png" class="d-block w-100" alt="...">
+                                            <div class="land-card-info">
+                                                <h4>Mobile <br> Nexus Mobile Pro 256GB</h4>
+                                                <p>Limited Time: Online Only!</p>
+                                            </div>
+                                        </div>
+                                </div>
+                                 <div class="col-12">
+                                <div class="land-card land-img-con2">
+                                           <img src="imgs/imgi_17_hero-Banner-3.png" class="d-block w-100" alt="...">
+                                            <div class="land-card-info">
+                                                <h4>Mobile <br> Nexus Mobile Pro 256GB</h4>
+                                                <p>Limited Time: Online Only!</p>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="Rec_Products">
+          <div class="container">
+            <div class="Rec-head">
+           <h2> Recommended Products</h2>
+            <a href="#">Show All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="Rec-body">
+                <div class="Rec-products">
+                    <!-- <div class="product">
+                        <div class="pro-inner">
+                            <div class="pro-img">
+                                <a href="#"><img src="imgs/imgi_101_pro04.png" alt=""></a>
+                            </div>
+                            <div class="pro-info">
+                                <a href="#"><h3>Pure Bass Headphones</h3></a>
+                                <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                                <div class="pro-rate">
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <span>(1 review)</span>
+                                </div>
+                                <div class="pro-price">
+                                    <span><del>$90.00</del></span>
+                                    <span>$60.00</span>
+                                </div>
+                                <button>Add To Cart</button>
+                            </div>
+                        </div>
+                    </div> -->
+                    <div class="product">
+                        <div class="pro-inner">
+                            <div class="pro-img">
+                                <a href="#">
+                                    <img src="imgs/imgi_29_pro05.png" alt="">
+                                    <img src="imgs/imgi_20_cat03.png" alt="">
+                                </a>
+                            </div>
+                            <div class="pro-info">
+                                <a href="#"><h3>Pure Bass Headphones</h3></a>
+                                <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                                <div class="pro-rate">
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <span>(1 review)</span>
+                                </div>
+                                <div class="pro-price">
+                                    <span><del>$90.00</del></span>
+                                    <span>$60.00</span>
+                                </div>
+                                <button>Add To Cart</button>
+                            </div>
+                            <div class="pro-controls">
+                                <div class="icon-con">
+                                    <i class="fa-regular fa-heart"></i>
+                                </div>
+                                 <div class="icon-con">
+                                    <i class="fa-regular fa-eye"></i>
+                                </div>
+                                 <div class="icon-con">
+                                    <i class="fa-solid fa-code-compare"></i>
+                                </div>
+                             
+                            </div>
+                            <div class="pro-discont">
+                                -20%
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product">
+                        <div class="pro-inner">
+                            <div class="pro-img">
+                                <a href="#">
+                                    <img src="imgs/imgi_29_pro05.png" alt="">
+                                    <img src="imgs/imgi_20_cat03.png" alt="">
+                                </a>
+                            </div>
+                            <div class="pro-info">
+                                <a href="#"><h3>Pure Bass Headphones</h3></a>
+                                <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                                <div class="pro-rate">
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <span>(1 review)</span>
+                                </div>
+                                <div class="pro-price">
+                                    <span><del>$90.00</del></span>
+                                    <span>$60.00</span>
+                                </div>
+                                <button>Add To Cart</button>
+                            </div>
+                            <div class="pro-controls">
+                                <div class="icon-con">
+                                    <i class="fa-regular fa-heart"></i>
+                                </div>
+                                 <div class="icon-con">
+                                    <i class="fa-regular fa-eye"></i>
+                                </div>
+                                 <div class="icon-con">
+                                    <i class="fa-solid fa-code-compare"></i>
+                                </div>
+                             
+                            </div>
+                            <div class="pro-discont">
+                                -20%
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product">
+                        <div class="pro-inner">
+                            <div class="pro-img">
+                                <a href="#">
+                                    <img src="imgs/imgi_29_pro05.png" alt="">
+                                    <img src="imgs/imgi_20_cat03.png" alt="">
+                                </a>
+                            </div>
+                            <div class="pro-info">
+                                <a href="#"><h3>Pure Bass Headphones</h3></a>
+                                <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                                <div class="pro-rate">
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <span>(1 review)</span>
+                                </div>
+                                <div class="pro-price">
+                                    <span><del>$90.00</del></span>
+                                    <span>$60.00</span>
+                                </div>
+                                <button>Add To Cart</button>
+                            </div>
+                            <div class="pro-controls">
+                                <div class="icon-con">
+                                    <i class="fa-regular fa-heart"></i>
+                                </div>
+                                 <div class="icon-con">
+                                    <i class="fa-regular fa-eye"></i>
+                                </div>
+                                 <div class="icon-con">
+                                    <i class="fa-solid fa-code-compare"></i>
+                                </div>
+                             
+                            </div>
+                            <div class="pro-discont">
+                                -20%
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product">
+                        <div class="pro-inner">
+                            <div class="pro-img">
+                                <a href="#">
+                                    <img src="imgs/imgi_29_pro05.png" alt="">
+                                    <img src="imgs/imgi_20_cat03.png" alt="">
+                                </a>
+                            </div>
+                            <div class="pro-info">
+                                <a href="#"><h3>Pure Bass Headphones</h3></a>
+                                <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                                <div class="pro-rate">
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <span>(1 review)</span>
+                                </div>
+                                <div class="pro-price">
+                                    <span><del>$90.00</del></span>
+                                    <span>$60.00</span>
+                                </div>
+                                <button>Add To Cart</button>
+                            </div>
+                            <div class="pro-controls">
+                                <div class="icon-con">
+                                    <i class="fa-regular fa-heart"></i>
+                                </div>
+                                 <div class="icon-con">
+                                    <i class="fa-regular fa-eye"></i>
+                                </div>
+                                 <div class="icon-con">
+                                    <i class="fa-solid fa-code-compare"></i>
+                                </div>
+                             
+                            </div>
+                            <div class="pro-discont">
+                                -20%
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product">
+                        <div class="pro-inner">
+                            <div class="pro-img">
+                                <a href="#">
+                                    <img src="imgs/imgi_29_pro05.png" alt="">
+                                    <img src="imgs/imgi_20_cat03.png" alt="">
+                                </a>
+                            </div>
+                            <div class="pro-info">
+                                <a href="#"><h3>Pure Bass Headphones</h3></a>
+                                <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                                <div class="pro-rate">
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" "></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                                    <span>(1 review)</span>
+                                </div>
+                                <div class="pro-price">
+                                    <span><del>$90.00</del></span>
+                                    <span>$60.00</span>
+                                </div>
+                                <button>Add To Cart</button>
+                            </div>
+                            <div class="pro-controls">
+                                <div class="icon-con">
+                                    <i class="fa-regular fa-heart"></i>
+                                </div>
+                                 <div class="icon-con">
+                                    <i class="fa-regular fa-eye"></i>
+                                </div>
+                                 <div class="icon-con">
+                                    <i class="fa-solid fa-code-compare"></i>
+                                </div>
+                             
+                            </div>
+                            <div class="pro-discont">
+                                -20%
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+          </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js" integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  </body>
+</html>

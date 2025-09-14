@@ -1,0 +1,315 @@
+@import url("https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+/* Global */
+
+.search-box {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* Dropdown (inside search bar) */
+.category-select {
+  border: none !important;
+  border-radius: 0;
+  box-shadow: none;
+  width: 150px !important; 
+  padding-left: 15px;
+}
+
+/* Search input */
+.search-input {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Search button */
+.search-btn {
+  border-radius: 10px 10px ;
+  background-color: #198753!important;
+  padding: 10px 30px !important;
+  border: #198753 !important;
+}
+img{
+  width: 200px;
+}
+
+.nav .nav-link {
+color: black; 
+transition: color 0.3s ease; 
+}
+.nav .nav-link:hover {
+color: #198753 !important; 
+}
+
+.nav .nav-item:first-child .nav-link {
+color: green !important; 
+
+}
+
+.sale{
+color: black;
+}
+:root {
+  --mainColor: #006955;
+  --secColor: #dd3842;
+  --blackColor: #000;
+  --whiteColor: #fff;
+  --paraColor: #92949f;
+  --mainBRadius: 7px;
+  --mainTransition: 0.5s;
+}
+* {
+  font-family: "Bai Jamjuree", sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+.container {
+  width: 90%;
+  margin: 0 auto;
+  padding: 0 5px;
+}
+main {
+  background-color: #eaeaec;
+}
+/* End Global */
+
+/* Rec_Products */
+#Rec_Products {
+  padding: 50px 0;
+}
+.Rec-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--whiteColor);
+  padding: 10px;
+  border-radius: var(--mainBRadius);
+}
+
+.Rec-head a {
+  color: var(--blackColor);
+  transition: color var(--mainTransition);
+  font-weight: 600;
+}
+.Rec-head a:hover {
+  color: var(--mainColor);
+}
+.Rec-body {
+  margin-top: 20px;
+}
+.Rec-body .Rec-products {
+  overflow: auto;
+  display: flex;
+}
+.Rec-products .product {
+  width: calc(100% / 5);
+  padding: 5px;
+}
+.Rec-products .product .pro-inner {
+  position: relative;
+  background: var(--whiteColor);
+  border-radius: var(--mainBRadius);
+  padding: 10px;
+}
+
+.Rec-products .product .pro-img a {
+  position: relative;
+  display: block;
+}
+.Rec-products .product .pro-img img {
+  width: 100%;
+  transition: opacity var(--mainTransition);
+}
+.Rec-products .product .pro-img img:last-child {
+  position: absolute;
+  width: 80%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+}
+.Rec-products .product .pro-img:hover a img:last-child {
+  opacity: 1;
+}
+.Rec-products .product .pro-img:hover a img:first-child {
+  opacity: 0;
+}
+.Rec-products .pro-info {
+  margin-top: 10px;
+}
+.Rec-products .pro-info a {
+  color: var(--mainColor);
+}
+.Rec-products .pro-info p {
+  font-size: 15px;
+  color: var(--paraColor);
+  margin: 8px 0;
+}
+.Rec-products .pro-info .pro-rate {
+}
+.Rec-products .pro-info .pro-rate i {
+  font-size: 12px;
+  color: var(--secColor);
+}
+.Rec-products .pro-info .pro-rate span {
+  margin-left: 5px;
+  font-size: 14px;
+}
+.Rec-products .pro-info .pro-price {
+  margin: 8px 0;
+}
+.Rec-products .pro-info .pro-price span:first-child {
+  color: var(--paraColor);
+  margin-right: 20px;
+}
+.Rec-products .pro-info button {
+  display: block;
+  outline: 0;
+  padding: 8px 15px;
+  width: 100%;
+  border: 1px solid var(--mainColor);
+  background: transparent;
+  color: var(--mainColor);
+  border-radius: var(--mainBRadius);
+  transition: all var(--mainTransition);
+}
+.Rec-products .product:hover .pro-info button {
+  color: var(--whiteColor);
+  background: var(--mainColor);
+  cursor: pointer;
+}
+.pro-controls {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  transition: opacity var(--mainTransition);
+}
+.product:hover .pro-controls {
+  opacity: 1;
+}
+.pro-controls .icon-con {
+  background: var(--whiteColor);
+  margin: 5px 0;
+  padding: 5px;
+  border-radius: var(--mainBRadius);
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+.pro-controls .icon-con i {
+  transition: color var(--mainTransition);
+}
+.pro-controls .icon-con:hover i {
+  color: var(--mainColor);
+  cursor: pointer;
+}
+.pro-discont {
+  position: absolute;
+  background: var(--secColor);
+  padding: 8px 15px;
+  color: var(--whiteColor);
+  top: 10px;
+  left: 10px;
+  border-radius: var(--mainBRadius);
+}
+@media screen and (max-width: 992px) {
+  .Rec-products .product {
+    min-width: 220px;
+  }
+}
+@media screen and (max-width: 500px) {
+  .Rec-head {
+    flex-direction: column;
+  }
+  .Rec-head h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+}
+/* End Rec_Products */
+
+/* Landing */
+
+#Landing .carousel-indicators {
+  bottom: -10px;
+}
+#Landing  .land-card {
+  position: relative;
+}
+#Landing  .land-img-con img {
+  transition: all var(--mainTransition);
+}
+#Landing  .land-img-con img:nth-of-type(2) {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: var(--mainBRadius);
+  opacity: 0;
+}
+#Landing  .land-img-con2{
+  overflow: hidden;
+  border-radius: var(--mainBRadius);
+}
+#Landing  .land-img-con2 img{
+  transition: transform var(--mainTransition);
+}
+#Landing  .land-img-con2:hover img{
+  transform: scale(1.1);
+}
+#Landing  .land-card-info {
+  padding: 20px;
+  color: var(--whiteColor);
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+}
+#Landing  .land-card-info span:not(h1 span) {
+  font-size: 20px;
+  text-transform: uppercase;
+  display: block;
+}
+#Landing  .land-card-info span:not(span:nth-of-type(2)) {
+  color: yellow;
+}
+
+#Landing  .land-card-info h1 {
+}
+#Landing  .land-card-info a {
+  display: block;
+  background: var(--whiteColor);
+  color: var(--blackColor);
+  width: fit-content;
+  padding: 8px 16px;
+  border-radius: var(--mainBRadius);
+  margin-top: 10px;
+  transition: all var(--mainTransition);
+}
+#Landing  .land-card-info a:hover {
+  background: var(--blackColor);
+  color: var(--whiteColor);
+}
+/* End Landing */
+@media screen and (max-width: 767px) {
+  #Landing  .land-img-con {
+    height: 500px;
+  }
+  #Landing  .land-img-con img:first-child {
+    opacity: 0;
+  }
+  #Landing  .land-img-con img:nth-of-type(2) {
+    opacity: 1;
+    height: 100%;
+    object-fit: cover;
+  }
+}
